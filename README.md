@@ -1,18 +1,9 @@
-# piratehooked.com
+# Pirate Hooked
 
-Single-page site. Drop these two files on any static host.
+Creative strategy site for trading and investing fintech. Static files, no build step.
 
-## Deploy
-
-Point the domain `piratehooked.com` at one of:
-
-- **Cloudflare Pages** — upload the folder, set custom domain
-- **Netlify** — drag the folder onto [app.netlify.com/drop](https://app.netlify.com/drop), then add the domain
-- **GitHub Pages / Vercel** — same files, no build step
-
-No framework. `index.html` + `styles.css`.
-
-## Links
-
-- Audit CTA: https://calendly.com/todd-piratehooked/30min
+- Live domain: https://piratehooked.com
+- Audit booking: https://calendly.com/todd-piratehooked/30min
 - Email: todd@piratehooked.com
+
+`CNAME` keeps GitHub Pages pointed at the apex domain. Cloudflare Pages can deploy the same folder.
